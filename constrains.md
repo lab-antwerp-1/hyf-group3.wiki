@@ -30,12 +30,12 @@ Some boundaries around our project.
   - Alina: basic level of HTML and CSS
   - Sanne: basic level HTML and CSS
   - Abu: Intermediate level HTML and CSS
-  - Tahmina:
+  - Tahmina: basic level HTML and CSS, Intermediate level UI design.
 - amount of time available to work on the project
   - Alina: 3h/day
   - Sanne: 5h/day
   - Abu: 2h/day
-  - Tahmina:
+  - Tahmina: 3h/day
 
 ## Internal: Voluntary
 
