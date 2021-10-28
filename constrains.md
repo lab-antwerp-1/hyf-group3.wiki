@@ -27,10 +27,17 @@ Some boundaries around our project.
 -->
 
 - individual skill levels:
-  - Alina: basic level of HTML and CSS
-  - Sanne: basic level HTML and CSS
-  - Abu: Intermediate level HTML and CSS
-  - Tahmina: basic level HTML and CSS, Intermediate level UI design.
+  - Alina: 
+    - basic level of HTML and CSS
+    - from the very beginning Figma
+  - Sanne: 
+    - basic level HTML and CSS
+    - from the very beginning Figma
+  - Abu  
+    - Intermediate level HTML and CSS
+  - Tahmina  
+    - basic level HTML and CSS  
+    - Intermediate level UI design
 - amount of time available to work on the project
   - Alina: 3h/day
   - Sanne: 5h/day
